@@ -81,11 +81,3 @@ CREATE TABLE zepto (
 ```
 
 2. Load the data from `psql`:
-
-```
-\copy zepto FROM 'Analysis_Done_By_SQl.csv' WITH (FORMAT csv, HEADER true, ENCODING 'WIN1252')
-```
-
-3. Run the queries in `SQL-analysis-by-Roshan.sql`.
-
-> **Note:** the CSV is already cleaned. Skip the `UPDATE` statement, or prices will be divided by 100 a second time.
